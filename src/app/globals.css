@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  --color-ivory: #f4ede2;
+  --color-ivory-light: #faf7f2;
+  --color-maroon: #590d14;
+  --color-maroon-deep: #38070b;
+  --color-champagne: #b9977b;
+  --color-champagne-light: #d6bfa9;
+  --color-border-ivory: #e5dac9;
+}
+
+@layer base {
+  body {
+    background-color: #faf7f2;
+    color: #2b1014;
+    overflow-x: hidden;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
